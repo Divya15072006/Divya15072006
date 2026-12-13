@@ -2,7 +2,6 @@
   &lt;/ THINK. BUILD. BREAK. REPEAT. &gt;
 </h1>
 <br/>
-
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+Web+Development+!+!;Building+Projects+.+.+.;Learning+New+Technologies+." />
 </h3>
