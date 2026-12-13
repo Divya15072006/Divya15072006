@@ -1,24 +1,43 @@
 <h1 align="center">
   &lt;/ THINK. BUILD. BREAK. REPEAT. &gt;
 </h1>
+
+<br/>
+
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+Web+Development+!+!;Building+Projects+.+.+.;Learning+New+Technologies+." />
 </h3>
 
+<br/><br/>
+
+<!--Technologies-->
+
 <h2 align="center"> Technologies & Tools</h2>
 
+<br/>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,python,mysql,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,python,mysql&perline=5&theme=dark" />
 </p>
 
-## 📊 GitHub Statistics
+<br/>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode&perline=5&theme=dark" />
+</p>
+<br/><br/>
+<!--GitHub Statistics-->
+<h2 align="center">📊 GitHub Statistics</h2>
+<br/>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Divya15072006&show_icons=true&theme=github_dark&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya15072006&layout=compact&theme=github_dark&hide_border=true" height="165" />
 </p>
+<br/><br/>
 
+<!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 My Contribution Graph</h2>
+<br/>
 
 <p align="center">
   <picture>
