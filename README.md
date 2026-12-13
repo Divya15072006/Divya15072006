@@ -1,3 +1,14 @@
+<h1 align="center">Hi 👋, I'm Divya</h1>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+Web+Development;Building+Projects;Learning+New+Technologies" />
+</h3>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Divya15072006&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya15072006&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
 
 <h2 align="center">🐍 My Contribution Graph</h2>
 
