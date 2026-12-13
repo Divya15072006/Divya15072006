@@ -1,4 +1,22 @@
 ## Hi there 👋
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Divya15072006/Divya15072006/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Divya15072006/Divya15072006/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Divya15072006/Divya15072006/output/github-snake.svg"
+    />
+  </picture>
+</p>
 
 <!--
 **Divya15072006/Divya15072006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
