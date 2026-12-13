@@ -4,6 +4,13 @@
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+Web+Development+!+!;Building+Projects+.+.+.;Learning+New+Technologies+." />
 </h3>
+
+<h2 align="center"> Technologies & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,python,mysql,html,css,git,github,vscode" />
+</p>
+
 ## 📊 GitHub Statistics
 
 <p align="center">
