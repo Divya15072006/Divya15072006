@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <h2 align="center">🐍 My Contribution Graph</h2>
 
 <p align="center">
